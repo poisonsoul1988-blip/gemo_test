@@ -1,0 +1,7 @@
+9037571919:AAFIty8YoEStWVQg9YR8FM14k5LrMJNABwk
+
+https://api.telegram.org/bot9037571919:AAFIty8YoEStWVQg9YR8FM14k5LrMJNABwk/getUpdates
+
+-1004243556670
+
+java "-DconfigFile=notifications/config.json" -jar ./notifications/allure-notifications-5.1.2.jar

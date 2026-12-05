@@ -1,0 +1,15 @@
+{
+  "base": {
+    "project": "my-project",
+    "environment": "ci",
+    "comment": "Release smoke · master",
+    "reportLink": "https://jenkins.qa.guru/job/ivan_e161_ui_tests_with_pajeobject_with_attachments/",
+    "language" : "en",
+    "allureFolder": "C:/Users/Ivan/AppData/Local/Temp/2297020339275686840/allure-report",
+    "enableChart": true
+  },
+  "telegram": {
+    "token": "9037571919:AAFIty8YoEStWVQg9YR8FM14k5LrMJNABwk",
+    "chat": "-1004243556670"
+  }
+}

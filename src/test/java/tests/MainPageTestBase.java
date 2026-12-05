@@ -1,0 +1,40 @@
+package tests;
+
+import com.codeborne.selenide.Configuration;
+import org.junit.jupiter.api.BeforeAll;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+import java.util.Map;
+
+public class MainPageTestBase {
+
+    @BeforeAll
+    static void setupEnvironment() {
+        String baseUrl = System.getProperty("baseUrl", "https://gemotest.ru/");
+        String browser = System.getProperty("browser", "chrome");
+        String remoteHost = System.getProperty("remoteUrl", "selenoid.qa.guru/wd/hub");
+        String remoteUser = System.getProperty("remoteUser", "user1");
+        String remotePass = System.getProperty("remotePassword", "1234");
+        String browserSize = System.getProperty("browserSize", "1920x1080");
+        String browserVersion = System.getProperty("browserVersion", "157");
+        boolean headless = Boolean.parseBoolean(System.getProperty("headless"));
+
+        Configuration.browserSize = browserSize;
+        Configuration.baseUrl = baseUrl;
+        Configuration.browser = browser;
+        Configuration.browserVersion = browserVersion;
+        Configuration.headless = headless;
+
+
+        ChromeOptions chromeOptions = new ChromeOptions();
+        chromeOptions.addArguments("--disable-dev-shm-usage", "--no-sandbox");
+        chromeOptions.setCapability("se:cdpEnabled", false);
+        chromeOptions.setCapability("selenoid:options", Map.of(
+                "enableVNC", true,
+                "enableVideo", true
+        ));
+        Configuration.browserCapabilities = chromeOptions;
+
+        Configuration.remote = "https://" + remoteUser + ":" + remotePass + "@" + remoteHost;
+    }
+}
