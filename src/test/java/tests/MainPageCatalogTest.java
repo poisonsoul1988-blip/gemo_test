@@ -57,7 +57,7 @@ public class MainPageCatalogTest extends MainPageTestBase {
 
         step("Close catalog", () -> {
             mainPage
-                    .closeCatalog();
+                    .openCatalog();
         });
 
         step("Check that catalog is closed", () -> {
