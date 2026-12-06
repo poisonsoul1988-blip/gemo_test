@@ -115,7 +115,7 @@ ___
 
 ___
 <a id="allure-testops"></a>
-## <img alt="Allure" height="25" src="images/logo/Allure2.svg" width="25"/></a>Интеграция с <a target="_blank" href="https://allure.autotests.cloud/project/2197/dashboards">Allure TestOps</a>
+## <img alt="Allure" height="25" src="images/logo/Allure2.svg" width="25"/></a>Интеграция с <a target="_blank" href="https://allure.qa.guru/project/5469/dashboards/5741">Allure TestOps</a>
 ____
 ### *Allure TestOps Dashboard*
 
@@ -137,7 +137,7 @@ ____
 
 ___
 <a id="jira"></a>
-## <img alt="Allure" height="25" src="images/logo/Jira.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://jira.autotests.cloud/browse/HOMEWORK-682">Jira</a>
+## <img alt="Allure" height="25" src="images/logo/Jira.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://jira.qa.guru/browse/MUL-104">Jira</a>
 ____
 <p align="center">  
 <img title="Jira" src="images/screen/jira.png" width="850">  
@@ -156,6 +156,6 @@ ____
 ## <img alt="Selenoid" height="25" src="images/logo/Selenoid.svg" width="25"/></a> Примеры видео выполнения тестов на Selenoid
 ____
 <p align="center">
-<img title="Selenoid Video" src="images/video/video.mp4" width="550" height="350"  alt="video">   
+<img title="Selenoid Video" src="images/video/video.gif" width="550" height="350"  alt="video">   
 </p>
 
