@@ -89,3 +89,73 @@ test
 -Dheadless=$HEADLESS
 ```
 ___
+<a id="allure"></a>
+## <img alt="Allure" height="25" src="images/logo/Allure.svg" width="25"/></a> <a name="Allure"></a>Allure [отчет](https://jenkins.qa.guru/job/ivan_e161_gemo_test_catalog_tests/2/allure/)</a>
+___
+
+### *Основная страница отчёта*
+
+<p align="center">  
+<img title="Allure Overview Dashboard" src="images/screen/allure.png" width="850">  
+</p>  
+
+### *Тест-кейсы*
+
+<p align="center">  
+<img title="Allure Tests" src="images/screen/allure2.png" width="850">  
+</p>
+
+### *Графики*
+
+  <p align="center">  
+<img title="Allure Graphics" src="images/screen/allure3.png" width="850">
+
+<img title="Allure Graphics" src="images/screen/allure4.png" width="850">  
+</p>
+
+___
+<a id="allure-testops"></a>
+## <img alt="Allure" height="25" src="images/logo/Allure2.svg" width="25"/></a>Интеграция с <a target="_blank" href="https://allure.autotests.cloud/project/2197/dashboards">Allure TestOps</a>
+____
+### *Allure TestOps Dashboard*
+
+<p align="center">  
+<img title="Allure TestOps Dashboard" src="images/screen/TestOps.png" width="850">  
+</p>  
+
+### *Ручные тест-кейсы*
+
+<p align="center">  
+<img title="Allure Tests" src="images/screen/TestOps2.png" width="850">  
+</p>
+
+### *Авто тест-кейсы*
+
+<p align="center">  
+<img title="Allure TestOps Tests" src="images/screen/TestOps3.png" width="850">  
+</p>
+
+___
+<a id="jira"></a>
+## <img alt="Allure" height="25" src="images/logo/Jira.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://jira.autotests.cloud/browse/HOMEWORK-682">Jira</a>
+____
+<p align="center">  
+<img title="Jira" src="images/screen/jira.png" width="850">  
+</p>
+
+____
+<a id="telegram"></a>
+## <img alt="Allure" height="25" src="images/logo/Telegram.svg" width="25"/></a> Уведомление в Telegram при помощи бота
+____
+<p align="center">  
+<img title="Allure Overview Dashboard" src="images/screen/telegram.png" width="550">  
+</p>
+
+____
+<a id="video"></a>
+## <img alt="Selenoid" height="25" src="images/logo/Selenoid.svg" width="25"/></a> Примеры видео выполнения тестов на Selenoid
+____
+<p align="center">
+<img title="Selenoid Video" src="images/video/video.mp4" width="550" height="350"  alt="video">   
+</p>
+
