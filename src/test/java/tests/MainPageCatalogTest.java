@@ -98,7 +98,6 @@ public class MainPageCatalogTest extends MainPageTestBase {
                     .openPage();
         });
 
-
         step("Open catalog", () -> {
             mainPage
                     .openCatalog();
@@ -173,7 +172,5 @@ public class MainPageCatalogTest extends MainPageTestBase {
                         .expectedMedicalServicesTabCategoryTitles());
         });
     }
-
-
 
 }

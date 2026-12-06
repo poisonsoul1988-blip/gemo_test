@@ -20,8 +20,8 @@ public class MainPageTestBase {
         String baseUrl = System.getProperty("baseUrl", "https://gemotest.ru/");
         String browser = System.getProperty("browser", "chrome");
         String remoteHost = System.getProperty("remoteUrl", "selenoid.qa.guru/wd/hub");
-        String remoteUser = System.getProperty("remoteUser", "user1");
-        String remotePass = System.getProperty("remotePassword", "1234");
+        String remoteUser = System.getProperty("remoteUser");
+        String remotePass = System.getProperty("remotePassword");
         String browserSize = System.getProperty("browserSize", "1920x1080");
         String browserVersion = System.getProperty("browserVersion", "157");
         boolean headless = Boolean.parseBoolean(System.getProperty("headless"));
